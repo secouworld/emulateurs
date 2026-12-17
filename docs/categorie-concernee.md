@@ -1,4 +1,4 @@
-# Nouvelles catégories — Émulateurs
+# Nouvelles catégories consolidées — Émulateurs
 
 Ressources et outils de gestion pour l’émulation multi-systèmes.
 

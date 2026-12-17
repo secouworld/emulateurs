@@ -1,7 +1,7 @@
 # emulateurs
 
 🟨 **Catégorie :** Utilitaires  
-📁 **Secteur :** Nouvelles catégories — Émulateurs  
+📁 **Secteur :** Nouvelles catégories consolidées — Émulateurs  
 🔗 **Lien :** https://github.com/secouworld/emulateurs
 
 ## Description
@@ -25,7 +25,7 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 ## Classement et suivi
 
 - **Catégorie :** Utilitaires
-- **Secteur :** Nouvelles catégories — Émulateurs
+- **Secteur :** Nouvelles catégories consolidées — Émulateurs
 - **Lien :** https://github.com/secouworld/emulateurs
 - **Description :** Ressources et outils de gestion pour l’émulation multi-systèmes.
 
