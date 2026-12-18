@@ -7,6 +7,11 @@
 ## Description
 Ressources et outils de gestion pour l’émulation multi-systèmes.
 
+## Ressources disponibles
+
+- [Guide RetroArch](docs/DEMARRER-RETROARCH.md) : installation, choix des cœurs et limites.
+- [Ressources et licences](RESSOURCES.md) : référence au projet officiel.
+
 ## Domaines / Métiers / Consoles concernés
 - Émulateurs non classés par famille
 
@@ -20,7 +25,7 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide et références disponibles; inventaire et configuration automatiques restent prévus.
 
 ## Classement et suivi
 
@@ -42,5 +47,5 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Les outils d'inventaire et de configuration automatiques restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
