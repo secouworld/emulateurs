@@ -17,6 +17,7 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 - [Catalogue des émulateurs](docs/emulateurs/README.md) : une fiche par émulateur (liens officiels, plateformes, configuration, manettes, shaders, dump légal).
 - [Guides généraux](docs/GUIDES.md) : cadre légal, dump de ses propres jeux et BIOS, manettes, shaders.
 - [Guide RetroArch](docs/DEMARRER-RETROARCH.md) : installation, choix des cœurs et limites.
+- [Personnalités et équipes](docs/PERSONNALITES.md) : développeurs les plus connus par domaine.
 - [Ressources et licences](RESSOURCES.md) : référence au projet officiel.
 
 ## Domaines / Métiers / Consoles concernés
