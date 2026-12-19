@@ -20,6 +20,7 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 - [Personnalités et équipes](docs/PERSONNALITES.md) : développeurs les plus connus par domaine.
 - [Jeux et contenus légaux](docs/JEUX-LEGAUX.md) : homebrew, freeware et sources officielles.
 - [Recompilations PC](docs/RECOMPILATIONS.md) : redirection vers [RecompLauncher](https://recomplauncher.com/) (jeux natifs sur PC, fichiers de jeu à fournir soi-même).
+- [Contribuer](CONTRIBUTING.md) : ajouter une fiche, corriger une information.
 - Données : [CSV](data/emulateurs.csv) · [JSON](data/emulateurs.json).
 - [Ressources et licences](RESSOURCES.md) : référence au projet officiel.
 
