@@ -1,0 +1,60 @@
+slug,nom,famille,site,depot,licence,plateformes,systemes
+fbneo,FinalBurn Neo,Arcade,https://github.com/finalburnneo/FBNeo,https://github.com/finalburnneo/FBNeo,Licence personnalisée à usage non commercial (voir le dépôt),Windows; Linux; macOS,"Arcade CPS-1/2/3, Neo Geo, Sega, Konami, etc."
+mame,MAME,Arcade,https://www.mamedev.org/,https://github.com/mamedev/mame,GPL-2.0+ / BSD-3-Clause (selon les fichiers),Windows; Linux; macOS,"Bornes d'arcade, ordinateurs et consoles historiques"
+supermodel,Supermodel,Arcade,https://www.supermodel3.com/,https://www.supermodel3.com/,GPL-3.0,Windows; Linux; macOS,Sega Model 3
+altirra,Altirra,Atari,https://www.virtualdub.org/altirra.html,https://www.virtualdub.org/altirra.html,GPL-2.0+,Windows,Atari 8 bits et 5200
+atari800,Atari800,Atari,https://atari800.github.io/,https://github.com/atari800/atari800,GPL-2.0+,Windows; Linux; macOS,Atari 5200 et ordinateurs 8 bits
+hatari,Hatari,Atari,https://www.hatari-emu.org/,https://github.com/hatari/hatari,GPL-2.0+,Windows; Linux; macOS,Atari ST/STE/TT/Falcon
+stella,Stella,Atari,https://stella-emu.github.io/,https://github.com/stella-emu/stella,GPL-2.0,Windows; Linux; macOS,Atari 2600
+virtualjaguar,Virtual Jaguar,Atari,https://icculus.org/virtualjaguar/,https://icculus.org/virtualjaguar/,GPL-3.0,Windows; Linux; macOS,Atari Jaguar
+batocera,Batocera,Frontends et distributions,https://batocera.org/,https://github.com/batocera-linux/batocera.linux,GPL-3.0 (composants variés),PC; ARM; consoles portables,Distribution Linux dédiée à l'émulation
+es-de,EmulationStation Desktop Edition,Frontends et distributions,https://es-de.org/,https://gitlab.com/es-de/emulationstation-de,GPL-3.0,Windows; Linux; macOS; Android,Frontend plein écran
+openemu,OpenEmu,Frontends et distributions,https://openemu.org/,https://github.com/OpenEmu/OpenEmu,BSD-2-Clause (cœurs : licences variées),macOS,Frontend macOS multi-systèmes
+pegasus,Pegasus Frontend,Frontends et distributions,https://pegasus-frontend.org/,https://github.com/mmatyas/pegasus-frontend,GPL-3.0,Windows; Linux; macOS; Android,Frontend personnalisable
+playnite,Playnite,Frontends et distributions,https://playnite.link/,https://github.com/JosefNemec/Playnite,MIT,Windows,Bibliothèque de jeux (PC et émulateurs)
+recalbox,Recalbox,Frontends et distributions,https://www.recalbox.com/,https://github.com/recalbox/recalbox,GPL-3.0 (composants variés),PC; Raspberry Pi; ARM,Distribution Linux dédiée à l'émulation
+retropie,RetroPie,Frontends et distributions,https://retropie.org.uk/,https://github.com/RetroPie/RetroPie-Setup,GPL-3.0 (composants variés),Raspberry Pi; PC,Distribution d'émulation pour Raspberry Pi
+86box,86Box,Multi-systèmes,https://86box.net/,https://github.com/86Box/86Box,GPL-2.0,Windows; Linux; macOS,PC rétro (IBM PC et compatibles)
+ares,ares,Multi-systèmes,https://ares-emu.net/,https://github.com/ares-emulator/ares,ISC,Windows; Linux; macOS,"Multi-systèmes (NES, SNES, N64, Mega Drive, PC Engine, etc.)"
+dosbox-staging,DOSBox Staging,Multi-systèmes,https://www.dosbox-staging.org/,https://github.com/dosbox-staging/dosbox-staging,GPL-2.0+,Windows; Linux; macOS,PC DOS
+fuse,Fuse,Multi-systèmes,https://fuse-emulator.sourceforge.net/,https://sourceforge.net/projects/fuse-emulator/,GPL-2.0+,Windows; Linux; macOS,ZX Spectrum
+openmsx,openMSX,Multi-systèmes,https://openmsx.org/,https://github.com/openMSX/openMSX,GPL-2.0,Windows; Linux; macOS,"MSX, MSX2, MSX2+, turboR"
+retroarch,RetroArch,Multi-systèmes,https://www.retroarch.com/,https://github.com/libretro/RetroArch,GPL-3.0,Windows; Linux; macOS; Android; iOS; consoles homebrew,"Interface qui charge des cœurs libretro (NES, SNES, Mega Drive, PS1, etc.)"
+ruffle,Ruffle,Multi-systèmes,https://ruffle.rs/,https://github.com/ruffle-rs/ruffle,MIT / Apache-2.0,Windows; Linux; macOS; navigateur,Adobe Flash (SWF)
+scummvm,ScummVM,Multi-systèmes,https://www.scummvm.org/,https://github.com/scummvm/scummvm,GPL-3.0 / GPL-2.0+,Windows; Linux; macOS; Android; iOS,"Moteurs de jeux d'aventure (LucasArts, Sierra, etc.)"
+vice,VICE,Multi-systèmes,https://vice-emu.sourceforge.io/,https://sourceforge.net/projects/vice-emu/,GPL-2.0+,Windows; Linux; macOS,"Commodore C64, C128, VIC-20, Plus/4, PET"
+winuae,WinUAE,Multi-systèmes,https://www.winuae.net/,https://github.com/tonioni/WinUAE,GPL-2.0,Windows,Amiga
+azahar,Azahar,Nintendo,https://azahar-emu.org/,https://github.com/azahar-emu/azahar,GPL-2.0,Windows; Linux; macOS; Android,Nintendo 3DS
+bsnes,bsnes,Nintendo,https://github.com/bsnes-emu/bsnes,https://github.com/bsnes-emu/bsnes,GPL-3.0,Windows; Linux; macOS,Super Nintendo / Super Famicom (précision cycle)
+cemu,Cemu,Nintendo,https://cemu.info/,https://github.com/cemu-project/Cemu,MPL-2.0,Windows; Linux; macOS,Wii U
+desmume,DeSmuME,Nintendo,https://desmume.org/,https://github.com/TASEmulators/desmume,GPL-2.0,Windows; Linux; macOS,Nintendo DS
+dolphin,Dolphin,Nintendo,https://dolphin-emu.org/,https://github.com/dolphin-emu/dolphin,GPL-2.0+,Windows; Linux; macOS; Android,"GameCube, Wii"
+fceux,FCEUX,Nintendo,https://fceux.com/,https://github.com/TASEmulators/fceux,GPL-2.0,Windows; Linux; macOS,NES / Famicom (outils TAS/débogage)
+gambatte,Gambatte,Nintendo,https://github.com/sinamas/gambatte,https://github.com/sinamas/gambatte,GPL-2.0,Windows; Linux; via RetroArch,"Game Boy, Game Boy Color"
+melonds,melonDS,Nintendo,https://melonds.kuribo64.net/,https://github.com/melonDS-emu/melonDS,GPL-3.0,Windows; Linux; macOS,Nintendo DS / DSi
+mesen,Mesen,Nintendo,https://www.mesen.ca/,https://github.com/SourMesen/Mesen2,GPL-3.0,Windows; Linux; macOS,"NES/Famicom, SNES, Game Boy/GBC, GBA, PC Engine, SMS, WonderSwan"
+mgba,mGBA,Nintendo,https://mgba.io/,https://github.com/mgba-emu/mgba,MPL-2.0,Windows; Linux; macOS,"Game Boy, GBC, GBA"
+mupen64plus,Mupen64Plus,Nintendo,https://mupen64plus.org/,https://github.com/mupen64plus/mupen64plus-core,GPL-2.0+,Windows; Linux; macOS,Nintendo 64
+nestopia,Nestopia UE,Nintendo,https://github.com/0ldsk00l/nestopia,https://github.com/0ldsk00l/nestopia,GPL-2.0,Windows; Linux; macOS,NES / Famicom
+project64,Project64,Nintendo,https://www.pj64-emu.com/,https://github.com/project64/project64,GPL-2.0,Windows,Nintendo 64
+sameboy,SameBoy,Nintendo,https://sameboy.github.io/,https://github.com/LIJI32/SameBoy,MIT,Windows; Linux; macOS,"Game Boy, Game Boy Color"
+snes9x,Snes9x,Nintendo,https://www.snes9x.com/,https://github.com/snes9xgit/snes9x,Licence personnalisée à usage non commercial (voir le dépôt),Windows; Linux; macOS,Super Nintendo
+vba-m,VisualBoyAdvance-M,Nintendo,https://vba-m.com/,https://github.com/visualboyadvance-m/visualboyadvance-m,GPL-2.0,Windows; Linux; macOS,"Game Boy, GBC, GBA"
+duckstation,DuckStation,PlayStation,https://www.duckstation.org/,https://github.com/stenzek/duckstation,Voir la licence actuelle du dépôt (a évolué),Windows; Linux; macOS; Android,PlayStation 1
+pcsx-rearmed,PCSX-ReARMed,PlayStation,https://github.com/notaz/pcsx_rearmed,https://github.com/notaz/pcsx_rearmed,GPL-2.0,Linux; via RetroArch; ARM,PlayStation 1 (optimisé ARM)
+pcsx-redux,PCSX-Redux,PlayStation,https://github.com/grumpycoders/pcsx-redux,https://github.com/grumpycoders/pcsx-redux,GPL-2.0+,Windows; Linux,PlayStation 1 (orienté développement)
+pcsx2,PCSX2,PlayStation,https://pcsx2.net/,https://github.com/PCSX2/pcsx2,GPL-3.0,Windows; Linux; macOS,PlayStation 2
+play,Play!,PlayStation,https://purei.org/,https://github.com/jpd002/Play-,BSD-2-Clause,Windows; Linux; macOS; Android; iOS,PlayStation 2
+ppsspp,PPSSPP,PlayStation,https://www.ppsspp.org/,https://github.com/hrydgard/ppsspp,GPL-2.0+,Windows; Linux; macOS; Android; iOS,PSP
+rpcs3,RPCS3,PlayStation,https://rpcs3.net/,https://github.com/RPCS3/rpcs3,GPL-2.0,Windows; Linux; macOS,PlayStation 3
+shadps4,shadPS4,PlayStation,https://shadps4.net/,https://github.com/shadps4-emu/shadPS4,GPL-2.0,Windows; Linux; macOS,PlayStation 4 (développement précoce)
+vita3k,Vita3K,PlayStation,https://vita3k.org/,https://github.com/Vita3K/Vita3K,GPL-3.0,Windows; Linux; macOS; Android,PlayStation Vita
+blastem,BlastEm,Sega,https://www.retrodev.com/blastem/,https://github.com/libretro/blastem,GPL-3.0,Windows; Linux; macOS,Mega Drive / Genesis
+flycast,Flycast,Sega,https://flycast.github.io/,https://github.com/flyinghead/flycast,GPL-2.0,Windows; Linux; macOS; Android,"Dreamcast, NAOMI, Atomiswave"
+genesisplusgx,Genesis Plus GX,Sega,https://github.com/ekeeke/Genesis-Plus-GX,https://github.com/ekeeke/Genesis-Plus-GX,Licence personnalisée à usage non commercial (voir le dépôt),via RetroArch (cœur libretro); consoles homebrew,"Master System, Game Gear, Mega Drive, Mega-CD"
+kronos,Kronos,Sega,https://github.com/FCare/Kronos,https://github.com/FCare/Kronos,GPL-2.0,Windows; Linux,Sega Saturn / ST-V
+mednafen,Mednafen,Sega,https://mednafen.github.io/,https://mednafen.github.io/,GPL-2.0+,Windows; Linux; macOS,"Saturn, Mega Drive, PS1, PC Engine, etc."
+ymir,Ymir,Sega,https://github.com/StrikerX3/Ymir,https://github.com/StrikerX3/Ymir,GPL-3.0,Windows; Linux; macOS,Sega Saturn
+cxbx,Cxbx-Reloaded,Xbox,https://cxbx-reloaded.co.uk/,https://github.com/Cxbx-Reloaded/Cxbx-Reloaded,GPL-2.0,Windows,Xbox originale (exécutables)
+xemu,xemu,Xbox,https://xemu.app/,https://github.com/xemu-project/xemu,GPL-2.0,Windows; Linux; macOS,Xbox originale
+xenia,Xenia,Xbox,https://xenia.jp/,https://github.com/xenia-project/xenia,BSD-3-Clause,Windows,Xbox 360
