@@ -14,7 +14,7 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 ## Ressources disponibles
 
 - [Index](INDEX.md) : renvoi vers les dépôts `secouworld/emulation-*` (xbox, neogeo, nintendo, atari, sega, playstation, arcade).
-- [Catalogue des émulateurs](docs/emulateurs/README.md) : une fiche par émulateur (liens officiels, plateformes, configuration, manettes, shaders, dump légal).
+- [Catalogue des émulateurs](docs/emulateurs/README.md) : une fiche par émulateur (liens officiels, plateformes, configuration, manettes, shaders, dump légal). Données brutes : [data/emulateurs.csv](data/emulateurs.csv).
 - [Guides généraux](docs/GUIDES.md) : cadre légal, dump de ses propres jeux et BIOS, manettes, shaders.
 - [Guide RetroArch](docs/DEMARRER-RETROARCH.md) : installation, choix des cœurs et limites.
 - [Personnalités et équipes](docs/PERSONNALITES.md) : développeurs les plus connus par domaine.
