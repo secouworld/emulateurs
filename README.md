@@ -18,6 +18,8 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 - [Guides généraux](docs/GUIDES.md) : cadre légal, dump de ses propres jeux et BIOS, manettes, shaders.
 - [Guide RetroArch](docs/DEMARRER-RETROARCH.md) : installation, choix des cœurs et limites.
 - [Personnalités et équipes](docs/PERSONNALITES.md) : développeurs les plus connus par domaine.
+- [Jeux et contenus légaux](docs/JEUX-LEGAUX.md) : homebrew, freeware et sources officielles.
+- Données : [CSV](data/emulateurs.csv) · [JSON](data/emulateurs.json).
 - [Ressources et licences](RESSOURCES.md) : référence au projet officiel.
 
 ## Domaines / Métiers / Consoles concernés

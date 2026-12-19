@@ -8,4 +8,5 @@
 - [Manettes](guides/manettes.md)
 - [Shaders et affichage](guides/shaders.md)
 - [Personnalités et équipes](PERSONNALITES.md)
+- [Jeux et contenus légaux](JEUX-LEGAUX.md)
 - [Guide RetroArch](DEMARRER-RETROARCH.md)

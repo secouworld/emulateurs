@@ -1,0 +1,514 @@
+[
+  {
+    "slug": "fbneo",
+    "nom": "FinalBurn Neo",
+    "famille": "Arcade",
+    "site": "https://github.com/finalburnneo/FBNeo",
+    "depot": "https://github.com/finalburnneo/FBNeo",
+    "licence": "Licence personnalisée à usage non commercial (voir le dépôt)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Arcade CPS-1/2/3, Neo Geo, Sega, Konami, etc."
+  },
+  {
+    "slug": "mame",
+    "nom": "MAME",
+    "famille": "Arcade",
+    "site": "https://www.mamedev.org/",
+    "depot": "https://github.com/mamedev/mame",
+    "licence": "GPL-2.0+ / BSD-3-Clause (selon les fichiers)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Bornes d'arcade, ordinateurs et consoles historiques"
+  },
+  {
+    "slug": "atari800",
+    "nom": "Atari800",
+    "famille": "Atari",
+    "site": "https://atari800.github.io/",
+    "depot": "https://github.com/atari800/atari800",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Atari 5200 et ordinateurs 8 bits"
+  },
+  {
+    "slug": "hatari",
+    "nom": "Hatari",
+    "famille": "Atari",
+    "site": "https://www.hatari-emu.org/",
+    "depot": "https://github.com/hatari/hatari",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Atari ST/STE/TT/Falcon"
+  },
+  {
+    "slug": "stella",
+    "nom": "Stella",
+    "famille": "Atari",
+    "site": "https://stella-emu.github.io/",
+    "depot": "https://github.com/stella-emu/stella",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Atari 2600"
+  },
+  {
+    "slug": "ares",
+    "nom": "ares",
+    "famille": "Multi-systèmes",
+    "site": "https://ares-emu.net/",
+    "depot": "https://github.com/ares-emulator/ares",
+    "licence": "ISC",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Multi-systèmes (NES, SNES, N64, Mega Drive, PC Engine, etc.)"
+  },
+  {
+    "slug": "dosbox-staging",
+    "nom": "DOSBox Staging",
+    "famille": "Multi-systèmes",
+    "site": "https://www.dosbox-staging.org/",
+    "depot": "https://github.com/dosbox-staging/dosbox-staging",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PC DOS"
+  },
+  {
+    "slug": "openmsx",
+    "nom": "openMSX",
+    "famille": "Multi-systèmes",
+    "site": "https://openmsx.org/",
+    "depot": "https://github.com/openMSX/openMSX",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "MSX, MSX2, MSX2+, turboR"
+  },
+  {
+    "slug": "retroarch",
+    "nom": "RetroArch",
+    "famille": "Multi-systèmes",
+    "site": "https://www.retroarch.com/",
+    "depot": "https://github.com/libretro/RetroArch",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS",
+      "consoles homebrew"
+    ],
+    "systemes": "Interface qui charge des cœurs libretro (NES, SNES, Mega Drive, PS1, etc.)"
+  },
+  {
+    "slug": "scummvm",
+    "nom": "ScummVM",
+    "famille": "Multi-systèmes",
+    "site": "https://www.scummvm.org/",
+    "depot": "https://github.com/scummvm/scummvm",
+    "licence": "GPL-3.0 / GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "systemes": "Moteurs de jeux d'aventure (LucasArts, Sierra, etc.)"
+  },
+  {
+    "slug": "vice",
+    "nom": "VICE",
+    "famille": "Multi-systèmes",
+    "site": "https://vice-emu.sourceforge.io/",
+    "depot": "https://sourceforge.net/projects/vice-emu/",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Commodore C64, C128, VIC-20, Plus/4, PET"
+  },
+  {
+    "slug": "azahar",
+    "nom": "Azahar",
+    "famille": "Nintendo",
+    "site": "https://azahar-emu.org/",
+    "depot": "https://github.com/azahar-emu/azahar",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "Nintendo 3DS"
+  },
+  {
+    "slug": "bsnes",
+    "nom": "bsnes",
+    "famille": "Nintendo",
+    "site": "https://github.com/bsnes-emu/bsnes",
+    "depot": "https://github.com/bsnes-emu/bsnes",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Super Nintendo / Super Famicom (précision cycle)"
+  },
+  {
+    "slug": "cemu",
+    "nom": "Cemu",
+    "famille": "Nintendo",
+    "site": "https://cemu.info/",
+    "depot": "https://github.com/cemu-project/Cemu",
+    "licence": "MPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Wii U"
+  },
+  {
+    "slug": "dolphin",
+    "nom": "Dolphin",
+    "famille": "Nintendo",
+    "site": "https://dolphin-emu.org/",
+    "depot": "https://github.com/dolphin-emu/dolphin",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "GameCube, Wii"
+  },
+  {
+    "slug": "melonds",
+    "nom": "melonDS",
+    "famille": "Nintendo",
+    "site": "https://melonds.kuribo64.net/",
+    "depot": "https://github.com/melonDS-emu/melonDS",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Nintendo DS / DSi"
+  },
+  {
+    "slug": "mesen",
+    "nom": "Mesen",
+    "famille": "Nintendo",
+    "site": "https://www.mesen.ca/",
+    "depot": "https://github.com/SourMesen/Mesen2",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "NES/Famicom, SNES, Game Boy/GBC, GBA, PC Engine, SMS, WonderSwan"
+  },
+  {
+    "slug": "mgba",
+    "nom": "mGBA",
+    "famille": "Nintendo",
+    "site": "https://mgba.io/",
+    "depot": "https://github.com/mgba-emu/mgba",
+    "licence": "MPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Game Boy, GBC, GBA"
+  },
+  {
+    "slug": "mupen64plus",
+    "nom": "Mupen64Plus",
+    "famille": "Nintendo",
+    "site": "https://mupen64plus.org/",
+    "depot": "https://github.com/mupen64plus/mupen64plus-core",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Nintendo 64"
+  },
+  {
+    "slug": "nestopia",
+    "nom": "Nestopia UE",
+    "famille": "Nintendo",
+    "site": "https://github.com/0ldsk00l/nestopia",
+    "depot": "https://github.com/0ldsk00l/nestopia",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "NES / Famicom"
+  },
+  {
+    "slug": "snes9x",
+    "nom": "Snes9x",
+    "famille": "Nintendo",
+    "site": "https://www.snes9x.com/",
+    "depot": "https://github.com/snes9xgit/snes9x",
+    "licence": "Licence personnalisée à usage non commercial (voir le dépôt)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Super Nintendo"
+  },
+  {
+    "slug": "duckstation",
+    "nom": "DuckStation",
+    "famille": "PlayStation",
+    "site": "https://www.duckstation.org/",
+    "depot": "https://github.com/stenzek/duckstation",
+    "licence": "Voir la licence actuelle du dépôt (a évolué)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "PlayStation 1"
+  },
+  {
+    "slug": "pcsx-redux",
+    "nom": "PCSX-Redux",
+    "famille": "PlayStation",
+    "site": "https://github.com/grumpycoders/pcsx-redux",
+    "depot": "https://github.com/grumpycoders/pcsx-redux",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux"
+    ],
+    "systemes": "PlayStation 1 (orienté développement)"
+  },
+  {
+    "slug": "pcsx2",
+    "nom": "PCSX2",
+    "famille": "PlayStation",
+    "site": "https://pcsx2.net/",
+    "depot": "https://github.com/PCSX2/pcsx2",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PlayStation 2"
+  },
+  {
+    "slug": "play",
+    "nom": "Play!",
+    "famille": "PlayStation",
+    "site": "https://purei.org/",
+    "depot": "https://github.com/jpd002/Play-",
+    "licence": "BSD-2-Clause",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "systemes": "PlayStation 2"
+  },
+  {
+    "slug": "ppsspp",
+    "nom": "PPSSPP",
+    "famille": "PlayStation",
+    "site": "https://www.ppsspp.org/",
+    "depot": "https://github.com/hrydgard/ppsspp",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "systemes": "PSP"
+  },
+  {
+    "slug": "rpcs3",
+    "nom": "RPCS3",
+    "famille": "PlayStation",
+    "site": "https://rpcs3.net/",
+    "depot": "https://github.com/RPCS3/rpcs3",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PlayStation 3"
+  },
+  {
+    "slug": "vita3k",
+    "nom": "Vita3K",
+    "famille": "PlayStation",
+    "site": "https://vita3k.org/",
+    "depot": "https://github.com/Vita3K/Vita3K",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "PlayStation Vita"
+  },
+  {
+    "slug": "blastem",
+    "nom": "BlastEm",
+    "famille": "Sega",
+    "site": "https://www.retrodev.com/blastem/",
+    "depot": "https://github.com/libretro/blastem",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Mega Drive / Genesis"
+  },
+  {
+    "slug": "flycast",
+    "nom": "Flycast",
+    "famille": "Sega",
+    "site": "https://flycast.github.io/",
+    "depot": "https://github.com/flyinghead/flycast",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "Dreamcast, NAOMI, Atomiswave"
+  },
+  {
+    "slug": "genesisplusgx",
+    "nom": "Genesis Plus GX",
+    "famille": "Sega",
+    "site": "https://github.com/ekeeke/Genesis-Plus-GX",
+    "depot": "https://github.com/ekeeke/Genesis-Plus-GX",
+    "licence": "Licence personnalisée à usage non commercial (voir le dépôt)",
+    "plateformes": [
+      "via RetroArch (cœur libretro)",
+      "consoles homebrew"
+    ],
+    "systemes": "Master System, Game Gear, Mega Drive, Mega-CD"
+  },
+  {
+    "slug": "mednafen",
+    "nom": "Mednafen",
+    "famille": "Sega",
+    "site": "https://mednafen.github.io/",
+    "depot": "https://mednafen.github.io/",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Saturn, Mega Drive, PS1, PC Engine, etc."
+  },
+  {
+    "slug": "ymir",
+    "nom": "Ymir",
+    "famille": "Sega",
+    "site": "https://github.com/StrikerX3/Ymir",
+    "depot": "https://github.com/StrikerX3/Ymir",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Sega Saturn"
+  },
+  {
+    "slug": "cxbx",
+    "nom": "Cxbx-Reloaded",
+    "famille": "Xbox",
+    "site": "https://cxbx-reloaded.co.uk/",
+    "depot": "https://github.com/Cxbx-Reloaded/Cxbx-Reloaded",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Xbox originale (exécutables)"
+  },
+  {
+    "slug": "xemu",
+    "nom": "xemu",
+    "famille": "Xbox",
+    "site": "https://xemu.app/",
+    "depot": "https://github.com/xemu-project/xemu",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Xbox originale"
+  },
+  {
+    "slug": "xenia",
+    "nom": "Xenia",
+    "famille": "Xbox",
+    "site": "https://xenia.jp/",
+    "depot": "https://github.com/xenia-project/xenia",
+    "licence": "BSD-3-Clause",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Xbox 360"
+  }
+]
