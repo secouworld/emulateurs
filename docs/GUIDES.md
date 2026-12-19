@@ -10,4 +10,5 @@
 - [Personnalités et équipes](PERSONNALITES.md)
 - [Jeux et contenus légaux](JEUX-LEGAUX.md)
 - [Recompilations PC (RecompLauncher)](RECOMPILATIONS.md)
+- [Listes awesome](AWESOME.md)
 - [Guide RetroArch](DEMARRER-RETROARCH.md)
