@@ -7,4 +7,5 @@
 - [BIOS et firmware](guides/bios-firmware.md)
 - [Manettes](guides/manettes.md)
 - [Shaders et affichage](guides/shaders.md)
+- [Personnalités et équipes](PERSONNALITES.md)
 - [Guide RetroArch](DEMARRER-RETROARCH.md)
