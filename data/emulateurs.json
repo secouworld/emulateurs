@@ -28,6 +28,32 @@
     "systemes": "Bornes d'arcade, ordinateurs et consoles historiques"
   },
   {
+    "slug": "supermodel",
+    "nom": "Supermodel",
+    "famille": "Arcade",
+    "site": "https://www.supermodel3.com/",
+    "depot": "https://www.supermodel3.com/",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Sega Model 3"
+  },
+  {
+    "slug": "altirra",
+    "nom": "Altirra",
+    "famille": "Atari",
+    "site": "https://www.virtualdub.org/altirra.html",
+    "depot": "https://www.virtualdub.org/altirra.html",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Atari 8 bits et 5200"
+  },
+  {
     "slug": "atari800",
     "nom": "Atari800",
     "famille": "Atari",
@@ -70,6 +96,129 @@
     "systemes": "Atari 2600"
   },
   {
+    "slug": "virtualjaguar",
+    "nom": "Virtual Jaguar",
+    "famille": "Atari",
+    "site": "https://icculus.org/virtualjaguar/",
+    "depot": "https://icculus.org/virtualjaguar/",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Atari Jaguar"
+  },
+  {
+    "slug": "batocera",
+    "nom": "Batocera",
+    "famille": "Frontends et distributions",
+    "site": "https://batocera.org/",
+    "depot": "https://github.com/batocera-linux/batocera.linux",
+    "licence": "GPL-3.0 (composants variés)",
+    "plateformes": [
+      "PC",
+      "ARM",
+      "consoles portables"
+    ],
+    "systemes": "Distribution Linux dédiée à l'émulation"
+  },
+  {
+    "slug": "es-de",
+    "nom": "EmulationStation Desktop Edition",
+    "famille": "Frontends et distributions",
+    "site": "https://es-de.org/",
+    "depot": "https://gitlab.com/es-de/emulationstation-de",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "Frontend plein écran"
+  },
+  {
+    "slug": "openemu",
+    "nom": "OpenEmu",
+    "famille": "Frontends et distributions",
+    "site": "https://openemu.org/",
+    "depot": "https://github.com/OpenEmu/OpenEmu",
+    "licence": "BSD-2-Clause (cœurs : licences variées)",
+    "plateformes": [
+      "macOS"
+    ],
+    "systemes": "Frontend macOS multi-systèmes"
+  },
+  {
+    "slug": "pegasus",
+    "nom": "Pegasus Frontend",
+    "famille": "Frontends et distributions",
+    "site": "https://pegasus-frontend.org/",
+    "depot": "https://github.com/mmatyas/pegasus-frontend",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "Frontend personnalisable"
+  },
+  {
+    "slug": "playnite",
+    "nom": "Playnite",
+    "famille": "Frontends et distributions",
+    "site": "https://playnite.link/",
+    "depot": "https://github.com/JosefNemec/Playnite",
+    "licence": "MIT",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Bibliothèque de jeux (PC et émulateurs)"
+  },
+  {
+    "slug": "recalbox",
+    "nom": "Recalbox",
+    "famille": "Frontends et distributions",
+    "site": "https://www.recalbox.com/",
+    "depot": "https://github.com/recalbox/recalbox",
+    "licence": "GPL-3.0 (composants variés)",
+    "plateformes": [
+      "PC",
+      "Raspberry Pi",
+      "ARM"
+    ],
+    "systemes": "Distribution Linux dédiée à l'émulation"
+  },
+  {
+    "slug": "retropie",
+    "nom": "RetroPie",
+    "famille": "Frontends et distributions",
+    "site": "https://retropie.org.uk/",
+    "depot": "https://github.com/RetroPie/RetroPie-Setup",
+    "licence": "GPL-3.0 (composants variés)",
+    "plateformes": [
+      "Raspberry Pi",
+      "PC"
+    ],
+    "systemes": "Distribution d'émulation pour Raspberry Pi"
+  },
+  {
+    "slug": "86box",
+    "nom": "86Box",
+    "famille": "Multi-systèmes",
+    "site": "https://86box.net/",
+    "depot": "https://github.com/86Box/86Box",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PC rétro (IBM PC et compatibles)"
+  },
+  {
     "slug": "ares",
     "nom": "ares",
     "famille": "Multi-systèmes",
@@ -96,6 +245,20 @@
       "macOS"
     ],
     "systemes": "PC DOS"
+  },
+  {
+    "slug": "fuse",
+    "nom": "Fuse",
+    "famille": "Multi-systèmes",
+    "site": "https://fuse-emulator.sourceforge.net/",
+    "depot": "https://sourceforge.net/projects/fuse-emulator/",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "ZX Spectrum"
   },
   {
     "slug": "openmsx",
@@ -129,6 +292,21 @@
     "systemes": "Interface qui charge des cœurs libretro (NES, SNES, Mega Drive, PS1, etc.)"
   },
   {
+    "slug": "ruffle",
+    "nom": "Ruffle",
+    "famille": "Multi-systèmes",
+    "site": "https://ruffle.rs/",
+    "depot": "https://github.com/ruffle-rs/ruffle",
+    "licence": "MIT / Apache-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "navigateur"
+    ],
+    "systemes": "Adobe Flash (SWF)"
+  },
+  {
     "slug": "scummvm",
     "nom": "ScummVM",
     "famille": "Multi-systèmes",
@@ -157,6 +335,18 @@
       "macOS"
     ],
     "systemes": "Commodore C64, C128, VIC-20, Plus/4, PET"
+  },
+  {
+    "slug": "winuae",
+    "nom": "WinUAE",
+    "famille": "Multi-systèmes",
+    "site": "https://www.winuae.net/",
+    "depot": "https://github.com/tonioni/WinUAE",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Amiga"
   },
   {
     "slug": "azahar",
@@ -202,6 +392,20 @@
     "systemes": "Wii U"
   },
   {
+    "slug": "desmume",
+    "nom": "DeSmuME",
+    "famille": "Nintendo",
+    "site": "https://desmume.org/",
+    "depot": "https://github.com/TASEmulators/desmume",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Nintendo DS"
+  },
+  {
     "slug": "dolphin",
     "nom": "Dolphin",
     "famille": "Nintendo",
@@ -215,6 +419,34 @@
       "Android"
     ],
     "systemes": "GameCube, Wii"
+  },
+  {
+    "slug": "fceux",
+    "nom": "FCEUX",
+    "famille": "Nintendo",
+    "site": "https://fceux.com/",
+    "depot": "https://github.com/TASEmulators/fceux",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "NES / Famicom (outils TAS/débogage)"
+  },
+  {
+    "slug": "gambatte",
+    "nom": "Gambatte",
+    "famille": "Nintendo",
+    "site": "https://github.com/sinamas/gambatte",
+    "depot": "https://github.com/sinamas/gambatte",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "via RetroArch"
+    ],
+    "systemes": "Game Boy, Game Boy Color"
   },
   {
     "slug": "melonds",
@@ -287,6 +519,32 @@
     "systemes": "NES / Famicom"
   },
   {
+    "slug": "project64",
+    "nom": "Project64",
+    "famille": "Nintendo",
+    "site": "https://www.pj64-emu.com/",
+    "depot": "https://github.com/project64/project64",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Nintendo 64"
+  },
+  {
+    "slug": "sameboy",
+    "nom": "SameBoy",
+    "famille": "Nintendo",
+    "site": "https://sameboy.github.io/",
+    "depot": "https://github.com/LIJI32/SameBoy",
+    "licence": "MIT",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Game Boy, Game Boy Color"
+  },
+  {
     "slug": "snes9x",
     "nom": "Snes9x",
     "famille": "Nintendo",
@@ -299,6 +557,20 @@
       "macOS"
     ],
     "systemes": "Super Nintendo"
+  },
+  {
+    "slug": "vba-m",
+    "nom": "VisualBoyAdvance-M",
+    "famille": "Nintendo",
+    "site": "https://vba-m.com/",
+    "depot": "https://github.com/visualboyadvance-m/visualboyadvance-m",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Game Boy, GBC, GBA"
   },
   {
     "slug": "duckstation",
@@ -314,6 +586,20 @@
       "Android"
     ],
     "systemes": "PlayStation 1"
+  },
+  {
+    "slug": "pcsx-rearmed",
+    "nom": "PCSX-ReARMed",
+    "famille": "PlayStation",
+    "site": "https://github.com/notaz/pcsx_rearmed",
+    "depot": "https://github.com/notaz/pcsx_rearmed",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Linux",
+      "via RetroArch",
+      "ARM"
+    ],
+    "systemes": "PlayStation 1 (optimisé ARM)"
   },
   {
     "slug": "pcsx-redux",
@@ -389,6 +675,20 @@
     "systemes": "PlayStation 3"
   },
   {
+    "slug": "shadps4",
+    "nom": "shadPS4",
+    "famille": "PlayStation",
+    "site": "https://shadps4.net/",
+    "depot": "https://github.com/shadps4-emu/shadPS4",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PlayStation 4 (développement précoce)"
+  },
+  {
     "slug": "vita3k",
     "nom": "Vita3K",
     "famille": "PlayStation",
@@ -444,6 +744,19 @@
       "consoles homebrew"
     ],
     "systemes": "Master System, Game Gear, Mega Drive, Mega-CD"
+  },
+  {
+    "slug": "kronos",
+    "nom": "Kronos",
+    "famille": "Sega",
+    "site": "https://github.com/FCare/Kronos",
+    "depot": "https://github.com/FCare/Kronos",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux"
+    ],
+    "systemes": "Sega Saturn / ST-V"
   },
   {
     "slug": "mednafen",
