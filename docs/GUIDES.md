@@ -1,0 +1,10 @@
+# Guides généraux
+
+[Accueil](../README.md) · [Index](../INDEX.md) · [Catalogue](emulateurs/README.md)
+
+- [Cadre légal](guides/cadre-legal.md)
+- [Dumper ses propres jeux](guides/dumper-ses-jeux.md)
+- [BIOS et firmware](guides/bios-firmware.md)
+- [Manettes](guides/manettes.md)
+- [Shaders et affichage](guides/shaders.md)
+- [Guide RetroArch](DEMARRER-RETROARCH.md)

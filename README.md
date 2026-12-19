@@ -1,4 +1,8 @@
-# emulateurs
+# secouworld · emulateurs
+
+[Index](INDEX.md) · [Catalogue](docs/emulateurs/README.md) · [Guides](docs/GUIDES.md) · [Ressources](RESSOURCES.md)
+
+> Bibliothèque **strictement légale** : aucune ROM, aucun BIOS, aucun lien vers des sites pirates.
 
 🟨 **Catégorie :** Utilitaires  
 📁 **Secteur :** Nouvelles catégories consolidées — Émulateurs  
@@ -9,6 +13,9 @@ Ressources et outils de gestion pour l’émulation multi-systèmes.
 
 ## Ressources disponibles
 
+- [Index](INDEX.md) : renvoi vers les dépôts `secouworld/emulation-*` (xbox, neogeo, nintendo, atari, sega, playstation, arcade).
+- [Catalogue des émulateurs](docs/emulateurs/README.md) : une fiche par émulateur (liens officiels, plateformes, configuration, manettes, shaders, dump légal).
+- [Guides généraux](docs/GUIDES.md) : cadre légal, dump de ses propres jeux et BIOS, manettes, shaders.
 - [Guide RetroArch](docs/DEMARRER-RETROARCH.md) : installation, choix des cœurs et limites.
 - [Ressources et licences](RESSOURCES.md) : référence au projet officiel.
 
