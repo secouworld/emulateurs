@@ -9,4 +9,5 @@
 - [Shaders et affichage](guides/shaders.md)
 - [Personnalités et équipes](PERSONNALITES.md)
 - [Jeux et contenus légaux](JEUX-LEGAUX.md)
+- [Recompilations PC (RecompLauncher)](RECOMPILATIONS.md)
 - [Guide RetroArch](DEMARRER-RETROARCH.md)
